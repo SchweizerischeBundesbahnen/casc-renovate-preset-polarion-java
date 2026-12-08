@@ -74,6 +74,10 @@ Unstable and vendor-specific versions are blocked:
 
 `provided` and `runtime` scope dependencies are disabled by default (except `ch.sbb.*` packages) to avoid unwanted updates to container-provided dependencies.
 
+### Polarion Artifacts
+
+`com.polarion.*` artifacts are disabled in every scope. They live only in a private repository that Renovate cannot read. Raise `polarion.version` by hand.
+
 ---
 
 ## Configuration Examples

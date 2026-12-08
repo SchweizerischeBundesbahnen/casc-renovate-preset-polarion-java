@@ -35,6 +35,16 @@
         "sbb"
       ],
       "enabled": false
+    },
+    {
+      "description": "Maven - Disable Polarion artifacts. They live only in a private repository that Renovate cannot read, so every lookup fails and loads Maven Central (429). Their version is `${polarion.version}`, raised by hand per Polarion release.",
+      "matchManagers": [
+        "maven"
+      ],
+      "matchPackageNames": [
+        "/^com\\.polarion\\./"
+      ],
+      "enabled": false
     }
   ]
 }
