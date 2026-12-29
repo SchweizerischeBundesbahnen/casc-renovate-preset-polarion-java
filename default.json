@@ -37,12 +37,14 @@
       "enabled": false
     },
     {
-      "description": "Maven - Disable Polarion artifacts. They live only in a private repository that Renovate cannot read, so every lookup fails and loads Maven Central (429). Their version is `${polarion.version}`, raised by hand per Polarion release.",
+      "description": "Maven - Disable Polarion artifacts, including the ones under other group IDs (Siemens integrations, the repackaged HiveMind). They live only in a private repository that Renovate cannot read, so every lookup fails and loads Maven Central (429). Their version is `${polarion.version}`, raised by hand per Polarion release.",
       "matchManagers": [
         "maven"
       ],
       "matchPackageNames": [
-        "/^com\\.polarion\\./"
+        "/^com\\.polarion\\./",
+        "/^com\\.siemens\\.polarion\\./",
+        "org.apache.hivemind:hivemind-1.1.1"
       ],
       "enabled": false
     }

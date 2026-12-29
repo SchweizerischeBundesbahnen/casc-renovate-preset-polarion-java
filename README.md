@@ -76,7 +76,7 @@ Unstable and vendor-specific versions are blocked:
 
 ### Polarion Artifacts
 
-`com.polarion.*` artifacts are disabled in every scope. They live only in a private repository that Renovate cannot read. Raise `polarion.version` by hand.
+`com.polarion.*`, `com.siemens.polarion.*` and the repackaged `org.apache.hivemind:hivemind-1.1.1` are disabled in every scope. They live only in a private repository that Renovate cannot read. Raise `polarion.version` by hand.
 
 ---
 

@@ -210,7 +210,7 @@ feat: add uv package manager support
 - GitHub Packages + the public JFrog repository + Maven Central registries
 - Extensive version filtering (no -SNAPSHOT, -jboss-, etc.)
 - Disabled provided/runtime deps (except SBB packages)
-- Disabled Polarion artifacts (`com.polarion.*`) in every scope
+- Disabled Polarion artifacts (`com.polarion.*`, `com.siemens.polarion.*`, repackaged HiveMind) in every scope
 - Automerge: minor/patch updates (3-day wait), SBB packages (immediate)
 
 **Version Filter Rationale:**
